@@ -1,1 +1,1 @@
-The sericea container is built from: https://pagure.io/workstation-ostree-config
+The sericea container is built from: https://pagure.io/workstation-ostree-config/blob/main/f/fedora-sericea.yaml
