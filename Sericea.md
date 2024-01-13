@@ -1,0 +1,1 @@
+The sericea container is built from: https://pagure.io/workstation-ostree-config
