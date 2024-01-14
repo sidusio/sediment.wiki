@@ -1,1 +1,1 @@
-The sericea container is built from: https://pagure.io/workstation-ostree-config/blob/main/f/fedora-sericea.yaml
+This image is based on the [ublue-os version](https://github.com/ublue-os/main/pkgs/container/sericea-main) of [Fedora Sericea](https://fedoraproject.org/sericea/).
